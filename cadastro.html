@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <script type="module" src="script.js"></script>
+    <style></style>
+  </head>
+  <body>
+    <header>
+      <h1>STARGREEN TECHNOLOGY</h1>
+
+      <img src="/IMAGENS/energia-limpa1.png"
+        alt="logo imagem marca StarGreen Technology"/>
+    </header>
+
+    <nav><h1>PREENCHA OS SEUS DADOS:</h1></nav>
+
+    <main>
+    <div>
+      <form action="processamento.php" method="post"></form>
+
+      <label for="campo_nome">Nome Completo ou Razão Social:</label>
+      <input type="text" name="campo_nome" id="campo_nome" required placeholder="Nome e/ou Razão Social"/><br/>
+
+      <label for="campo_documento">Digite seu CPF ou CNPJ:</label>
+      <input type="number" name="campo_documento" id="campo_documento" required placeholder="CPF/CNPJ sem pontos"/><br/>
+
+      <label for="campo_telefone">Digite o seu telefone:</label>
+      <input type="tel" name="campo_telefone" id="campo_telefone" required placeholder="1199999-9999"/><br/>
+
+      <label for="campo_cep">Digite o seu CEP:</label>
+      <input type="number" name="campo_cep" id="campo_cep" required placeholder="00000-000"/><br/>
+
+      <label for="campo_endereço">Digite o seu endereço completo:</label>
+      <input type="text" name="campo_endereço" id="campo_endereço" required placeholder="Exemplo: Av. Stargreen, Nº111"/><br/>
+
+      <label for="campo_email">Digite o seu email:</label>
+      <input type="email" name="campo_email" id="campo_email" required placeholder="stargreen@technology.com"/><br/>
+
+      <label for="campo_senha">Digite uma senha:</label>
+      <input type="password" name="campo_senha" id="campo_senha" required placeholder="Stargreen@123"/><br/>
+
+      <div>
+      <button>
+        <a href="tela-inicial.html">REGISTRAR</a>
+      </button>
+
+      <button>
+        <a href="index.html">VOLTAR</a>
+      </button>
+
+
+      </div>
+
+
+
+    </div>
+    </main>
+
+    <footer>
+      <div>
+        <a href="#"><img src="/IMAGENS/instagram.png" alt="icon do Instagram"></a>
+        <a href="#"><img src="/IMAGENS/facebook.png" alt="icon do Facebook"></a>
+        <a href="#"><img src="/IMAGENS/tiktok.png" alt="Icon do Tiktok"></a>
+        <a href="#"><img src="/IMAGENS/whatsapp.png" alt="Icon do Whatsapp"></a>
+      </div>
+    </footer>
+
+
+
+  </body>
+</html>
